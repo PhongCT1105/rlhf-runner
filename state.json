@@ -1,5 +1,5 @@
 {
-  "week": 12,
+  "week": 13,
   "history": [
     {
       "week": 1,
@@ -73,6 +73,13 @@
     },
     {
       "week": 11,
+      "distance": 21,
+      "outcome": "died at 21m seeing SS.",
+      "taught": null,
+      "votes": 0
+    },
+    {
+      "week": 12,
       "distance": 21,
       "outcome": "died at 21m seeing SS.",
       "taught": null,
